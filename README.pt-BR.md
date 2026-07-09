@@ -62,6 +62,9 @@ O Video Deduplicator varre sua biblioteca do Fotos, encontra **duplicatas exatas
 3. **Similaridade** — extrai 5 frames por vídeo (ffmpeg), calcula hashes perceptuais (pHash) e agrupa vídeos com distância média de Hamming ≤ 12 e razão de duração ≥ 85%
 4. **Interface** — servidor Flask local renderizado em janela nativa WKWebView
 
+## Considere apoiar
+[via Paypal](https://www.paypal.com/paypalme/gustavosaez) ou [via Stripe](https://donate.stripe.com/bIYg0B4JL5xI0Vy4gl)
+
 ## 📄 Licença
 
 MIT — © 2026 Gustavo Saez
