@@ -62,6 +62,9 @@ Video Deduplicator scans your Photos library, finds **exact duplicates** (conten
 3. **Similarity matching** — extracts 5 frames per video (ffmpeg), computes perceptual hashes (pHash), clusters videos with mean Hamming distance ≤ 12 and duration ratio ≥ 85%
 4. **Review UI** — local Flask server rendered in a native WKWebView window
 
+## Consider donate
+[Paypal Donate](https://www.paypal.com/paypalme/gustavosaez) or [Stripe Donate](https://donate.stripe.com/bIYg0B4JL5xI0Vy4gl)
+
 ## 📄 License
 
 MIT — © 2026 Gustavo Saez
